@@ -12,7 +12,7 @@ function handlemsg(evt){
  }
  function send(){
   setstatus(true)
-axios.post("http://localhost:5000/sendmail",{msg:msg,emaillist:emaillist})
+axios.post("https://bulkmail-backend-zeta.vercel.app/sendmail",{msg:msg,emaillist:emaillist})
 .then(function(data){
   if(data.data===true){
     alert("Email sent successfully")

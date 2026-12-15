@@ -3,7 +3,7 @@ const cors = require("cors")
 const app = express()
 const mongoose = require("mongoose")
 
-app.use(cors())
+app.use(cors({origin:"https://bulkmail-red-one.vercel.app"}))
 app.use(express.json())
 const nodemailer = require("nodemailer");
 mongoose.connect("mongodb+srv://Sujin:Sujin.s22@cluster0.b54xqup.mongodb.net/bulkmail")
