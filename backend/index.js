@@ -66,6 +66,4 @@ resolve("Success")
 })
 
 })
-app.listen(5000,function(){
-    console.log("Server started...")
-})
+module.exports = app
