@@ -14,6 +14,9 @@ mongoose.connect("mongodb+srv://Sujin:Sujin.s22@cluster0.b54xqup.mongodb.net/bul
 })
 const credential = mongoose.model("credential",{},"bulkmail")
 
+app.get("/", (req, res) => {
+    res.send("Bulk Email Backend is running successfully!")
+})
 
 app.post("/sendmail",function(req,res){
     var msg=req.body.msg
